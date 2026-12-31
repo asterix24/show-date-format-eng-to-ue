@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Convert eng date format to eu format",
+  "version": "1.2.2",
+  "description": "Convert eng data formati to Eu format on selected site list (gg/mm/aaaa).",
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "asterix24@gmail.com",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "permissions": [
+    "scripting",
+    "storage"
+  ],
+  "optional_host_permissions": [
+    "*://*/*"
+  ],
+  "background": {
+    "scripts": [
+      "sites.js",
+      "background.js"
+    ]
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_title": "Eu date format: choose sites",
+    "default_icon": "icon.svg"
+  }
+}

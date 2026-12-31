@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Date italiane: siti</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>Date italiane</h1>
+    <p>Le date vengono convertite solo nei siti di questo elenco.</p>
+
+    <form id="form">
+      <label for="address" id="label">Aggiungi un sito</label>
+      <div class="row">
+        <input id="address" type="text" placeholder="sito.com" autocomplete="off"
+               autocapitalize="none" spellcheck="false" aria-describedby="help message">
+        <button type="submit" id="save">Aggiungi</button>
+        <button type="button" id="cancel" hidden>Annulla</button>
+      </div>
+      <p id="help" class="note"><code>sito.com</code> comprende anche i sottodomini.
+        <code>sito.com/ordini</code> vale solo per gli indirizzi che iniziano così.</p>
+      <p id="message" role="status"></p>
+    </form>
+
+    <h2>Siti attivi</h2>
+    <ul id="list"></ul>
+    <p id="empty" hidden>Nessun sito: per ora l'estensione non modifica nessuna pagina.</p>
+  </main>
+  <script src="sites.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
